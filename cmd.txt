@@ -1,0 +1,1 @@
+pip install pymongo bip-utils python-telegram-bot requests
